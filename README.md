@@ -12,13 +12,13 @@ Para APSOT se incorporaron 196 registros. Al listado de abril de 2025 se agregó
 
 Para ASE-Medifé se incorporaron 194 registros del listado de julio de 2025, sin duplicados exactos. La revisión página por página permitió recuperar seis registros ubicados en el primer renglón de las páginas 2 a 7 del PDF.
 
-Para OSDE Alto Costo se conservaron 54 registros del listado de junio de 2025, que informa la condición de auditoría médica (Sí, No o Solo 1.ª vez), y se agregaron 541 registros complementarios del anexo oncológico de agosto de 2026. Posteriormente se actualizaron las condiciones de auditoría de LONQUEX y PEG NEUTROPINE PA y se incorporaron siete registros adicionales informados por el área. OSDE totaliza 602 registros. Cuando la auditoría depende del ámbito, se distingue ambulatorio de internación; cuando no fue informada, se muestra "No".
+Para OSDE Alto Costo se conservaron 54 registros del listado de junio de 2025, que informa la condición de auditoría médica (Sí, No o Solo 1.ª vez), y se agregaron 541 registros complementarios del anexo oncológico de agosto de 2026. Posteriormente se actualizaron las condiciones de auditoría de LONQUEX y PEG NEUTROPINE PA y se incorporaron siete registros adicionales informados por el área. OSDE totaliza 602 registros. Cuando la auditoría depende del ámbito, se distingue ambulatorio de internación; cuando no fue informada, se muestra "No informado".
 
-Para Caja Notarial se incorporaron 157 registros del listado de julio de 2026, sin duplicados exactos. El documento indica autorización para cada ciclo y documentación respaldatoria para inicios o cambios de tratamiento, pero no identifica auditoría médica por medicamento; por ese motivo la columna se muestra como "No".
+Para Caja Notarial se incorporaron 157 registros del listado de julio de 2026, sin duplicados exactos. El documento indica autorización para cada ciclo y documentación respaldatoria para inicios o cambios de tratamiento, pero no identifica auditoría médica por medicamento; por ese motivo la columna se muestra como "No informado".
 
 Para Colegio de Escribanos de la Provincia se incorporaron 184 registros, sin duplicados exactos. El documento informa vigencia desde el 1 de julio, sin especificar el año en el contenido, y no identifica auditoría médica por medicamento.
 
-Para FEMÉDICA Alto Costo se incorporaron 187 registros del listado de julio de 2026, sin duplicados exactos. El documento no identifica auditoría médica por medicamento; por ese motivo la columna se muestra como "No".
+Para FEMÉDICA Alto Costo se incorporaron 187 registros del listado de julio de 2026, sin duplicados exactos. El documento no identifica auditoría médica por medicamento; por ese motivo la columna se muestra como "No informado".
 
 Para IASEP Formosa se incorporaron 194 registros únicos con vigencia 1/9/2025. Se excluyeron ocho duplicados exactos detectados en el PDF original. El documento no identifica auditoría médica por medicamento.
 

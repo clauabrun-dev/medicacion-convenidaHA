@@ -38,7 +38,7 @@ function filtrar() {
   });
 }
 
-function claseAuditoria(valor = 'No') {
+function claseAuditoria(valor = 'No informado') {
   const estado = normalizar(valor);
   if (estado === 'si') return 'auditoria-si';
   if (estado === 'no') return 'auditoria-no';
@@ -61,7 +61,7 @@ function renderizar() {
       <tr>
         <td>${escapar(item.droga)}</td>
         <td>${escapar(item.medicamento)}</td>
-        <td><span class="auditoria ${claseAuditoria(item.auditoria)}">${escapar(item.auditoria || 'No')}</span></td>
+        <td><span class="auditoria ${claseAuditoria(item.auditoria)}">${escapar(item.auditoria || 'No informado')}</span></td>
       </tr>`).join('');
 
     return `
