@@ -38,7 +38,7 @@ function filtrar() {
   });
 }
 
-function claseAuditoria(valor = 'No informado') {
+function claseAuditoria(valor = 'No') {
   const estado = normalizar(valor);
   if (estado === 'si') return 'auditoria-si';
   if (estado === 'no') return 'auditoria-no';
@@ -61,7 +61,7 @@ function renderizar() {
       <tr>
         <td>${escapar(item.droga)}</td>
         <td>${escapar(item.medicamento)}</td>
-        <td><span class="auditoria ${claseAuditoria(item.auditoria)}">${escapar(item.auditoria || 'No informado')}</span></td>
+        <td><span class="auditoria ${claseAuditoria(item.auditoria)}">${escapar(item.auditoria || 'No')}</span></td>
       </tr>`).join('');
 
     return `
@@ -103,6 +103,7 @@ function renderizar() {
           <span class="items">${items.length} ítems</span>
           <span class="flecha">▼</span>
         </summary>
+        ${meta.leyenda ? `<p class="leyenda-financiador">${escapar(meta.leyenda)}</p>` : ''}
         ${contenido}
       </details>`;
   }).join('');

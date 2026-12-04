@@ -159,6 +159,16 @@ select:focus, input:focus { border-color: var(--acento); box-shadow: 0 0 0 3px r
 .grupo .flecha { color: var(--texto-suave); transition: transform .2s; }
 .grupo[open] > summary .flecha { transform: rotate(180deg); }
 
+.leyenda-financiador {
+  margin: 0;
+  padding: 12px 18px;
+  border-top: 1px solid var(--borde);
+  background: color-mix(in srgb, var(--superficie) 92%, var(--financiador-color) 8%);
+  color: var(--texto);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
 .categorias { border-top: 1px solid var(--borde); }
 .subgrupo { background: color-mix(in srgb, var(--superficie) 92%, var(--financiador-color) 8%); }
 .subgrupo + .subgrupo { border-top: 1px solid var(--borde); }
