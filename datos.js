@@ -2,7 +2,7 @@ const FINANCIADORES = {
   "Poder Judicial": {
     "color": "#6B4F3A",
     "vigencia": "15/06/2026",
-    "leyenda": "Desde el 1.º de diciembre, la medicación de alto costo requiere autorización para pacientes de primera vez o ante cambios de esquema terapéutico. Los requisitos para pacientes internados se encuentran en definición con el financiador.",
+    "leyenda": "Desde el 1.º de diciembre, la medicación de alto costo requiere autorización para pacientes de primera vez o ante cambios de esquema terapéutico.",
     "archivo": "documentos/Poder_Judicial_2026-06-15.pdf"
   },
   "APOS La Rioja": {
